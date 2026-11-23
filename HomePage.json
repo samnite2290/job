@@ -321,6 +321,14 @@
     "Auto_Update": "On",
     "Sync": "Off",
     "group_name": "OTT PLATFORMS",
+    "button_name": "BD ISP WIFI SERVER USERS",
+    "button_image_url": "https://github.com/samnite2290/img/blob/gh-pages/HOME/BDISPServer.png?raw=true",
+    "button_playlist_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/new_isp.m3u"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "OTT PLATFORMS",
     "button_name": "BD CONNECT 3 WIFI USERS",
     "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/HOME/Connect3.jpeg",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/WIFI/Connect 3"
