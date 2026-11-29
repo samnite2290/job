@@ -925,6 +925,22 @@
     "Auto_Update": "On",
     "Sync": "Off",
     "group_name": "COUNTRY",
+    "button_name": "Mexico",
+    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Mexico.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/mx.m3u"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
+    "button_name": "Netherlands",
+    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Netherlands.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/nl.m3u"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
     "button_name": "Moldova",
     "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/Country/Moldova.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_moldova.m3u8"
@@ -950,9 +966,33 @@
     "Auto_Update": "On",
     "Sync": "Off",
     "group_name": "COUNTRY",
-    "button_name": "Portugal",
+    "button_name": "Peru",
+    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Poland.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/pl.m3u"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
+    "button_name": "Portugal 1",
     "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Portugal.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/main/LiveTV/Portugal/LiveTV.m3u"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
+    "button_name": "Portugal 2",
+    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Portugal.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/pt.m3u"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
+    "button_name": "Romania",
+    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Romania.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/ro.m3u"
   },
   {
     "Auto_Update": "On",
