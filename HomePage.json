@@ -870,7 +870,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Indonesia 1",
-    "button_image_url": "https://i.postimg.cc/N0K4149f/image.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Indonesia.jpg",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/Indonesia.m3u"
   },
   {
@@ -878,14 +878,14 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Indonesia 2",
-    "button_image_url": "https://i.postimg.cc/N0K4149f/image.jpg",
-    "button_playlist_url": "https://raw.githubusercontent.com/TvJapan/iptv-jp/refs/heads/main/jp_relay.m3u"
+    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Indonesia.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/id.m3u"
   },
   {
     "Auto_Update": "On",
     "Sync": "Off",
     "group_name": "COUNTRY",
-    "button_name": "Japan",
+    "button_name": "Japan 1",
     "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Japan.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/TvJapan/terebi/refs/heads/main/JP.m3u"
   },
@@ -896,6 +896,14 @@
     "button_name": "Japan 2",
     "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Japan.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/jp.m3u"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
+    "button_name": "Japan 3",
+    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Japan.jpg",
+    "button_playlist_url": "https://raw.githubusercontent.com/TvJapan/iptv-jp/refs/heads/main/jp_relay.m3u"
   },
   {
     "Auto_Update": "On",
