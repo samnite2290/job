@@ -15,7 +15,7 @@
     "group_name": "SPORTS",
     "button_name": "FOOTBALL",
     "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/Football-MED.png",
-    "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/Football-Live.m3u"
+    "button_playlist_url": "https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/Football-Live.m3u"
   },
   {  
    "Auto_Update": "On",
@@ -23,7 +23,7 @@
     "group_name": "SPORTS",
     "button_name": "CRICKET",
     "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/Cricket-MED.png",
-    "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/Cricket-Live.m3u"
+    "button_playlist_url": "https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/Cricket-Live.m3u"
   },
  
 
