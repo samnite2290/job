@@ -33,314 +33,404 @@
   
 
 
-
-  
-
-
   {
-    "Date & Time": "06-12-2026-09:10 00 am",
+    "Date & Time": "09-12-2026-08:15 00 am",
     "multipleTimeRun": "Off",
     "multipleTime": "",
-    "Title": "Nepal 🆚 Uganda",
-    "Subtitle": "🏆 ICC 🏏 CRICKET WORLD CUP QUALIFIER PLAY-OFF 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Title": "Australia 🆚 New Zealand",
+    "Subtitle": "🏏 ICC WORLD TEST CHAMPIONSHIP 2025-2027 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
     "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
   },
   {
-    "Date & Time": "06-12-2026-09:10 00 am",
+    "Date & Time": "09-12-2026-09:10 00 am",
     "multipleTimeRun": "Off",
     "multipleTime": "",
-    "Title": "Italy 🆚 Namibia",
-    "Subtitle": "🏆 ICC 🏏 CRICKET WORLD CUP QUALIFIER PLAY-OFF 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Title": "Canada 🆚 Italy",
+    "Subtitle": "🏆 ICC 🏏 CRICKET WORLD CUP QUALIFIERS PLAY-OFF 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
     "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
   },
   {
-    "Date & Time": "06-12-2026-06:55 00 pm",
+    "Date & Time": "09-12-2026-09:10 00 am",
     "multipleTimeRun": "Off",
     "multipleTime": "",
-    "Title": "Osasuna 🆚 Elche",
+    "Title": "Jersey 🆚 Uganda",
+    "Subtitle": "🏆 ICC 🏏 CRICKET WORLD CUP QUALIFIERS PLAY-OFF 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "09-12-2026-10:25 00 am",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "Pakistan U19 🆚 England U19",
+    "Subtitle": "🏏 YOUTH ODI CRICKET 2026 | ENGLAND U19 TOUR OF PAKISTAN | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "09-12-2026-03:55 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "Singapore 🆚 Uzbekistan",
+    "Subtitle": "🏏 T20 INTERNATIONAL CRICKET 2026 | UZBEKISTAN TOUR OF SINGAPORE | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "09-12-2026-10:40 00 pm",
+    "multipleTimeRun": "On",
+    "multipleTime": "(09-12-2026-11:45 00 pm)",
+    "Title": "Real Betis 🆚 Como",
+    "Subtitle": "🏆 UEFA ⚽ CHAMPIONS LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "09-12-2026-10:40 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "Slovan Bratislava 🆚 Shakhtar Donetsk",
+    "Subtitle": "🏆 UEFA ⚽ CHAMPIONS LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "10-12-2026-01:55 00 am",
+    "multipleTimeRun": "On",
+    "multipleTime": "(10-12-2026-03:00 00 am)",
+    "Title": "Arsenal 🆚 Real Madrid",
+    "Subtitle": "🏆 UEFA ⚽ CHAMPIONS LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "10-12-2026-01:55 00 am",
+    "multipleTimeRun": "On",
+    "multipleTime": "(10-12-2026-03:00 00 am)",
+    "Title": "Borussia Dortmund 🆚 Inter",
+    "Subtitle": "🏆 UEFA ⚽ CHAMPIONS LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "10-12-2026-01:55 00 am",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "LASK 🆚 Fenerbahçe",
+    "Subtitle": "🏆 UEFA ⚽ CHAMPIONS LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "10-12-2026-01:55 00 am",
+    "multipleTimeRun": "On",
+    "multipleTime": "(10-12-2026-03:00 00 am)",
+    "Title": "Liverpool 🆚 Porto",
+    "Subtitle": "🏆 UEFA ⚽ CHAMPIONS LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "10-12-2026-01:55 00 am",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "Lens 🆚 Bodø/Glimt",
+    "Subtitle": "🏆 UEFA ⚽ CHAMPIONS LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "10-12-2026-01:55 00 am",
+    "multipleTimeRun": "On",
+    "multipleTime": "(10-12-2026-03:00 00 am)",
+    "Title": "PSV Eindhoven 🆚 Atlético Madrid",
+    "Subtitle": "🏆 UEFA ⚽ CHAMPIONS LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "10-12-2026-01:55 00 am",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "VfB Stuttgart 🆚 Lille",
+    "Subtitle": "🏆 UEFA ⚽ CHAMPIONS LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "10-12-2026-09:10 00 am",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "Nepal 🆚 United Arab Emirates । Watch on FanCode",
+    "Subtitle": "🏆 ICC 🏏 CRICKET WORLD CUP QUALIFIERS PLAY-OFF 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4251184_53172_NEP_UAE_FC-Web.png"
+  },
+  {
+    "Date & Time": "10-12-2026-09:10 00 am",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "Kuwait 🆚 Namibia । Watch on FanCode",
+    "Subtitle": "🏆 ICC 🏏 CRICKET WORLD CUP QUALIFIERS PLAY-OFF 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web12.png"
+  },
+  {
+    "Date & Time": "10-12-2026-09:55 00 pm",
+    "multipleTimeRun": "On",
+    "multipleTime": "(10-12-2026-11:30 00 pm)",
+    "Title": "South Africa 🆚 Bangladesh । Watch on FanCode",
+    "Subtitle": "🏏 T20 INTERNATIONAL CRICKET 2026 | BANGLADESH TOUR OF SOUTH AFRICA | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png"
+  },
+  {
+    "Date & Time": "10-12-2026-11:25 00 am",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "Yalla Shabab Giants 🆚 Mustafa Fragrance House Strikers । Watch on FanCode",
+    "Subtitle": "🏏 OMAN D20 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4251094_53163_YSG_MFR_fc-web.jpg"
+  },
+  {
+    "Date & Time": "10-12-2026-03:55 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "Royal Oman Stallions 🆚 Muscat Thunderers । Watch on FanCode",
+    "Subtitle": "🏏 OMAN D20 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4251095_53163_ROS_MUT_fc-web.jpg"
+  },
+  {
+    "Date & Time": "10-12-2026-01:25 00 am",
+    "multipleTimeRun": "On",
+    "multipleTime": "(10-12-2026-02:25 00 am)",
+    "Title": "Juventus 🆚 Hapoel Beer-Sheva",
+    "Subtitle": "🏆 UEFA ⚽ EUROPA LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "10-12-2026-01:25 00 am",
+    "multipleTimeRun": "On",
+    "multipleTime": "(10-12-2026-02:25 00 am)",
+    "Title": "Jagiellonia 🆚 Crystal Palace",
+    "Subtitle": "🏆 UEFA ⚽ EUROPA LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "10-12-2026-01:25 00 am",
+    "multipleTimeRun": "On",
+    "multipleTime": "(10-12-2026-02:25 00 am)",
+    "Title": "Omonia 🆚 Celtic",
+    "Subtitle": "🏆 UEFA ⚽ EUROPA LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "10-12-2026-01:25 00 am",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "Marseille 🆚 Celta Vigo",
+    "Subtitle": "🏆 UEFA ⚽ EUROPA LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "10-12-2026-01:25 00 am",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "Anderlecht 🆚 Hoffenheim",
+    "Subtitle": "🏆 UEFA ⚽ EUROPA LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "10-12-2026-01:25 00 am",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "AZ Alkmaar 🆚 Sturm Graz",
+    "Subtitle": "🏆 UEFA ⚽ EUROPA LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "10-12-2026-01:25 00 am",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "Rennes 🆚 GNK Dinamo",
+    "Subtitle": "🏆 UEFA ⚽ EUROPA LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "10-12-2026-08:25 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "Kairat Almaty 🆚 Universitatea Craiova",
+    "Subtitle": "🏆 UEFA ⚽ CONFERENCE LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "10-12-2026-10:40 00 pm",
+    "multipleTimeRun": "On",
+    "multipleTime": "(10-12-2026-11:45 00 pm)",
+    "Title": "Copenhagen 🆚 Lugano",
+    "Subtitle": "🏆 UEFA ⚽ CONFERENCE LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "10-12-2026-10:40 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "Getafe 🆚 Inter Escaldes",
+    "Subtitle": "🏆 UEFA ⚽ CONFERENCE LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "10-12-2026-10:40 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "Freiburg 🆚 Panathinaikos",
+    "Subtitle": "🏆 UEFA ⚽ CONFERENCE LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "10-12-2026-10:40 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "Brann 🆚 Braga",
+    "Subtitle": "🏆 UEFA ⚽ CONFERENCE LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "10-12-2026-10:40 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "Trabzonspor 🆚 Jablonec",
+    "Subtitle": "🏆 UEFA ⚽ CONFERENCE LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "12-12-2026-01:55 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "Melbourne Renegades 🆚 Perth Scorchers",
+    "Subtitle": "🏏 KFC BIG BASH LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "12-12-2026-09:55 00 pm",
+    "multipleTimeRun": "On",
+    "multipleTime": "(12-12-2026-11:30 00 pm)",
+    "Title": "South Africa 🆚 Bangladesh",
+    "Subtitle": "🏏 T20 INTERNATIONAL CRICKET 2026 | BANGLADESH TOUR OF SOUTH AFRICA | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "12-12-2026-08:55 00 pm",
+    "multipleTimeRun": "On",
+    "multipleTime": "(12-12-2026-10:00 00 pm)",
+    "Title": "Fulham 🆚 Brentford",
+    "Subtitle": "🏆 ENGLISH ⚽ PREMIER LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "12-12-2026-08:55 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "Ipswich Town 🆚 Newcastle United",
+    "Subtitle": "🏆 ENGLISH ⚽ PREMIER LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "12-12-2026-08:55 00 pm",
+    "multipleTimeRun": "On",
+    "multipleTime": "(12-12-2026-10:00 00 pm)",
+    "Title": "Liverpool 🆚 Leeds United",
+    "Subtitle": "🏆 ENGLISH ⚽ PREMIER LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "12-12-2026-11:25 00 pm",
+    "multipleTimeRun": "On",
+    "multipleTime": "(13-12-2026-12:30 00 am)",
+    "Title": "Manchester City 🆚 Chelsea",
+    "Subtitle": "🏆 ENGLISH ⚽ PREMIER LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "12-12-2026-06:55 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "Levante 🆚 Deportivo Alavés",
     "Subtitle": "🏆 SPANISH ⚽ LA LIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
     "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
   },
   {
-    "Date & Time": "06-12-2026-07:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Newcastle United 🆚 Sunderland",
-    "Subtitle": "🏆 ENGLISH ⚽ PREMIER LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Date & Time": "12-12-2026-09:10 00 pm",
+    "multipleTimeRun": "On",
+    "multipleTime": "(12-12-2026-10:15 00 pm)",
+    "Title": "Villarreal 🆚 Rayo Vallecano",
+    "Subtitle": "🏆 SPANISH ⚽ LA LIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
     "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
   },
   {
-    "Date & Time": "06-12-2026-07:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Everton 🆚 Fulham",
-    "Subtitle": "🏆 ENGLISH ⚽ PREMIER LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Date & Time": "12-12-2026-11:25 00 pm",
+    "multipleTimeRun": "On",
+    "multipleTime": "(13-12-2026-12:30 00 am)",
+    "Title": "Málaga 🆚 Barcelona",
+    "Subtitle": "🏆 SPANISH ⚽ LA LIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
     "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
   },
   {
-    "Date & Time": "06-12-2026-08:25 00 pm",
+    "Date & Time": "12-12-2026-07:55 00 pm",
     "multipleTimeRun": "Off",
     "multipleTime": "",
-    "Title": "Schalke 04 🆚 Borussia Dortmund । Watch on Sky Sports",
+    "Title": "Cagliari 🆚 Venezia",
+    "Subtitle": "🏆 ITALIAN ⚽ SERIE A 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "12-12-2026-10:55 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "Lecce 🆚 Sassuolo",
+    "Subtitle": "🏆 ITALIAN ⚽ SERIE A 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "12-12-2026-08:25 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "Borussia Dortmund 🆚 Augsburg",
     "Subtitle": "🏆 GERMAN ⚽ BUNDESLIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
     "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
   },
   {
-    "Date & Time": "06-12-2026-09:10 00 pm",
+    "Date & Time": "12-12-2026-08:25 00 pm",
     "multipleTimeRun": "Off",
     "multipleTime": "",
-    "Title": "Athletic Club 🆚 Real Madrid",
-    "Subtitle": "🏆 SPANISH ⚽ LA LIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Title": "FC Cologne 🆚 RB Leipzig",
+    "Subtitle": "🏆 GERMAN ⚽ BUNDESLIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
     "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
   },
   {
-    "Date & Time": "06-12-2026-10:25 00 pm",
+    "Date & Time": "12-12-2026-08:25 00 pm",
     "multipleTimeRun": "Off",
     "multipleTime": "",
-    "Title": "Tottenham Hotspur 🆚 Arsenal",
-    "Subtitle": "🏆 ENGLISH ⚽ PREMIER LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Title": "VfB Stuttgart 🆚 Union Berlin",
+    "Subtitle": "🏆 GERMAN ⚽ BUNDESLIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
     "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
   },
   {
-    "Date & Time": "06-12-2026-11:25 00 pm",
+    "Date & Time": "12-12-2026-08:25 00 pm",
     "multipleTimeRun": "Off",
     "multipleTime": "",
-    "Title": "Getafe 🆚 Valencia",
-    "Subtitle": "🏆 SPANISH ⚽ LA LIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Title": "Paderborn 🆚 Elversberg",
+    "Subtitle": "🏆 GERMAN ⚽ BUNDESLIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
     "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
   },
   {
-    "Date & Time": "07-12-2026-01:55 00 am",
+    "Date & Time": "12-12-2026-11:25 00 pm",
     "multipleTimeRun": "Off",
     "multipleTime": "",
-    "Title": "Atletico Madrid 🆚 Real Betis",
-    "Subtitle": "🏆 SPANISH ⚽ LA LIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Title": "Borussia Mönchengladbach 🆚 Eintracht Frankfurt",
+    "Subtitle": "🏆 GERMAN ⚽ BUNDESLIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
     "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
   },
   {
-    "Date & Time": "07-12-2026-09:10 00 am",
+    "Date & Time": "12-12-2026-10:10 00 pm",
     "multipleTimeRun": "Off",
     "multipleTime": "",
-    "Title": "Kuwait 🆚 Jersey",
-    "Subtitle": "🏆 ICC 🏏 CRICKET WORLD CUP QUALIFIER PLAY-OFF 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Title": "Paris Saint-Germain 🆚 Paris FC",
+    "Subtitle": "🏆 FRENCH ⚽ LIGUE 1 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
     "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
   },
-  {
-    "Date & Time": "07-12-2026-09:10 00 am",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Canada 🆚 United Arab Emirates",
-    "Subtitle": "🏆 ICC 🏏 CRICKET WORLD CUP QUALIFIER PLAY-OFF 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "07-12-2026-10:55 00 am",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Bahrain 🆚 Maldives",
-    "Subtitle": "🏏 GELEPHU MEN'S T20I SERIES 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "07-12-2026-01:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Bhutan 🆚 Thailand",
-    "Subtitle": "🏏 GELEPHU MEN'S T20I SERIES 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "07-12-2026-05:55 00 pm",
-    "multipleTimeRun": "On",
-    "multipleTime": "(07-12-2026-07:10 00 pm)",
-    "Title": "South Africa 🆚 Bangladesh । Watch on FanCode",
-    "Subtitle": "🏏 ODI CRICKET 2026 | BANGLADESH TOUR OF SOUTH AFRICA | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "07-12-2026-07:40 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Pakhtakor Tashkent 🆚 Tractor । Watch on FanCode",
-    "Subtitle": "🏆 AFC ⚽ CHAMPIONS LEAGUE ELITE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4248760_53053_PT_TFC_fc-web.jpg"
-  },
-  {
-    "Date & Time": "07-12-2026-09:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Venezia 🆚 Sassuolo",
-    "Subtitle": "🏆 ITALIAN ⚽ SERIE A 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "07-12-2026-09:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Al-Qadisiyah 🆚 Al Shamal । Watch on FanCode",
-    "Subtitle": "🏆 AFC ⚽ CHAMPIONS LEAGUE ELITE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4248762_53053_ALQ_ALS_fc-web.jpg"
-  },
-  {
-    "Date & Time": "07-12-2026-09:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Al Wasl 🆚 Al-Ittihad । Watch on FanCode",
-    "Subtitle": "🏆 AFC ⚽ CHAMPIONS LEAGUE ELITE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4248761_53053_AWS_ITT_fc-web.jpg"
-  },
-  {
-    "Date & Time": "07-12-2026-11:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Al Hilal 🆚 Al Ain । Watch on FanCode",
-    "Subtitle": "🏆 AFC ⚽ CHAMPIONS LEAGUE ELITE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4248764_53053_AHS_AAI_fc-web.jpg"
-  },
-  {
-    "Date & Time": "07-12-2026-11:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Al Sadd 🆚 Air Force SC । Watch on FanCode",
-    "Subtitle": "🏆 AFC ⚽ CHAMPIONS LEAGUE ELITE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4248765_53053_SDD_AFSC_fc-web.jpg"
-  },
-  {
-    "Date & Time": "08-12-2026-01:40 00 am",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Fiorentina 🆚 Cagliari",
-    "Subtitle": "🏆 ITALIAN ⚽ SERIE A 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "08-12-2026-01:55 00 am",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Sevilla 🆚 Malaga । Watch on FanCode",
-    "Subtitle": "🏆 SPANISH ⚽ LA LIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4247708_53004_SEV_MAG_FC-Web.png"
-  },
-  {
-    "Date & Time": "08-12-2026-09:55 00 am",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Bahrain 🆚 Nepal A",
-    "Subtitle": "🏏 GELEPHU MEN'S T20I SERIES 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4251323_53177_NEP-A_BRN_fc-web.jpg"
-  },
-  {
-    "Date & Time": "08-12-2026-01:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Bhutan 🆚 Maldives",
-    "Subtitle": "🏏 GELEPHU MEN'S T20I SERIES 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "08-12-2026-09:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Dubai Capitals 🆚 Sharjah Warriorz । Watch on FanCode",
-    "Subtitle": "🏏 DP WORLD ILT20 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4251071_53162_DC_SW_FC-WEB.jpg"
-  },
-  {
-    "Date & Time": "08-12-2026-09:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Al Gharafa 🆚 Al-Nassr । Watch on FanCode",
-    "Subtitle": "🏆 AFC ⚽ CHAMPIONS LEAGUE ELITE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4248766_53053_AGH_ANF_fc-web.jpg"
-  },
-  {
-    "Date & Time": "08-12-2026-09:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Al Hussein 🆚 Al Seeb । Watch on FanCode",
-    "Subtitle": "🏆 AFC ⚽ CHAMPIONS LEAGUE TWO 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4249039_53057_HUS_ALS_fc-web_1789025065907.jpg"
-  },
-  {
-    "Date & Time": "08-12-2026-09:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Al Shorta 🆚 East Bengal FC । Watch on FanCode",
-    "Subtitle": "🏆 AFC ⚽ CHAMPIONS LEAGUE TWO 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4249040_53057_SHR_EBFC_fc-web_1789025066153.jpg"
-  },
-  {
-    "Date & Time": "08-12-2026-11:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Viking FK 🆚 Feyenoord",
-    "Subtitle": "🏆 UEFA ⚽ CHAMPIONS LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "08-12-2026-11:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Villarreal 🆚 Sabah FK",
-    "Subtitle": "🏆 UEFA ⚽ CHAMPIONS LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "09-12-2026-01:55 00 am",
-    "multipleTimeRun": "On",
-    "multipleTime": "(09-12-2026-03:00 00 am)",
-    "Title": "AEK Athens 🆚 Galatasaray",
-    "Subtitle": "🏆 UEFA ⚽ CHAMPIONS LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "09-12-2026-01:55 00 am",
-    "multipleTimeRun": "On",
-    "multipleTime": "(09-12-2026-03:00 00 am)",
-    "Title": "Aston Villa 🆚 Paris Saint-Germain",
-    "Subtitle": "🏆 UEFA ⚽ CHAMPIONS LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "09-12-2026-01:55 00 am",
-    "multipleTimeRun": "On",
-    "multipleTime": "(09-12-2026-03:00 00 am)",
-    "Title": "Barcelona 🆚 Manchester City",
-    "Subtitle": "🏆 UEFA ⚽ CHAMPIONS LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "09-12-2026-01:55 00 am",
-    "multipleTimeRun": "On",
-    "multipleTime": "(09-12-2026-03:00 00 am)",
-    "Title": "Bayern Munich 🆚 Slavia Prague",
-    "Subtitle": "🏆 UEFA ⚽ CHAMPIONS LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "09-12-2026-01:55 00 am",
-    "multipleTimeRun": "On",
-    "multipleTime": "(09-12-2026-03:00 00 am)",
-    "Title": "Manchester United 🆚 RB Leipzig",
-    "Subtitle": "🏆 UEFA ⚽ CHAMPIONS LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "09-12-2026-01:55 00 am",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Napoli 🆚 Club Brugge",
-    "Subtitle": "🏆 UEFA ⚽ CHAMPIONS LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "09-12-2026-01:55 00 am",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "AS Roma 🆚 Sporting CP",
-    "Subtitle": "🏆 UEFA ⚽ CHAMPIONS LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
+
+
+  
+
+
+
 
 
 
